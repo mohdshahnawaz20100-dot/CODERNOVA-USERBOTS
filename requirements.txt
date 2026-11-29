@@ -1,7 +1,0 @@
-Telethon>=1.36,<2
-aiohttp>=3.9,<4
-aiosqlite>=0.20,<1
-Pillow>=10,<13
-pyfiglet>=1.0,<2
-img2pdf>=0.5,<1
-tzdata>=2024.1
