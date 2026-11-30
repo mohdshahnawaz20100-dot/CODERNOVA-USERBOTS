@@ -4,3 +4,11 @@ pypdf>=5.0.0
 gTTS>=2.5.4
 aiosqlite>=0.20.0
 telethon
+aiohttp
+aiosqlite
+Telethon
+Pillow
+pyfiglet
+img2pdf
+pypdf
+gTTS
